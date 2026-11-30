@@ -5,11 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+<<<<<<< HEAD
 ## [2.7.1] - 2026-11-03
 
 ### Added
 
 - Add Transifex translations link to README
+=======
+## [UNRELEASED]
+
+### Fixed
+
+- Faster display of the user's exports tab, now paginated, for users with many exports
+
+## [2.6.5] - 2026-11-03
+>>>>>>> 2b9a3a3 (Perf: paginate the exports tab of the user (#162))
 
 ### Fixed
 
