@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-25 02:52+0000\n"
+"POT-Creation-Date: 2026-12-01 13:31+0000\n"
 "PO-Revision-Date: 2018-02-20 13:00+0000\n"
 "Last-Translator: feonsu <feonsu@gmail.com>, 2023\n"
 "Language-Team: Slovak (Slovakia) (https://app.transifex.com/teclib/teams/28042/sk_SK/)\n"
@@ -21,6 +21,14 @@ msgstr ""
 "Language: sk_SK\n"
 "Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n == 1 ? 0 : n % 1 == 0 && n >= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);\n"
 
+#: templates/export_template.html.twig
+msgid "Asset export ref : "
+msgstr "Referencia exportu majetku:"
+
+#: templates/export_template.html.twig
+msgid "Signature"
+msgstr "Podpis"
+
 #: templates/config.html.twig
 msgid "Configuration"
 msgstr ""
@@ -29,11 +37,11 @@ msgstr ""
 msgid "Footer text"
 msgstr "Text päty"
 
-#: templates/config.html.twig inc/config.class.php:96
+#: templates/config.html.twig inc/config.class.php:95
 msgid "Landscape"
 msgstr "Na šírku"
 
-#: templates/config.html.twig inc/config.class.php:97
+#: templates/config.html.twig inc/config.class.php:96
 msgid "Portrait"
 msgstr "Na výšku"
 
@@ -49,38 +57,30 @@ msgstr "Formát"
 msgid "Generate new export"
 msgstr "Generovať nový report"
 
-#: templates/export_template.html.twig
-msgid "Asset export ref : "
-msgstr "Referencia exportu majetku:"
-
-#: templates/export_template.html.twig
-msgid "Signature"
-msgstr "Podpis"
-
-#: front/export.form.php:49
-msgid "PDF successfully generated."
-msgstr "PDF bolo úspešne vygenerované."
-
-#: inc/config.class.php:48 inc/export.class.php:46 setup.php:100
+#: inc/config.class.php:48 inc/export.class.php:47 setup.php:101
 msgid "Used items export"
 msgstr "Export používaných položiek"
 
-#: inc/export.class.php:163
+#: inc/export.class.php:166
 msgid "Reference number of export"
 msgstr "Referenčné číslo exportu"
 
-#: inc/export.class.php:164
+#: inc/export.class.php:167
 msgid "Date of export"
 msgstr "Dátum exportu"
 
-#: inc/export.class.php:165
+#: inc/export.class.php:168
 msgid "Author of export"
 msgstr "Autor exportu"
 
-#: inc/export.class.php:166
+#: inc/export.class.php:169
 msgid "Export document"
 msgstr "Dokument exportu"
 
-#: inc/export.class.php:286
+#: inc/export.class.php:302
 msgid "Used-Items-Export"
 msgstr "Export-používaných-položiek"
+
+#: front/export.form.php:50
+msgid "PDF successfully generated."
+msgstr "PDF bolo úspešne vygenerované."
