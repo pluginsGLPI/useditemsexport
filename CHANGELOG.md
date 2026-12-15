@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 - Make the plugin compatible with the Content Security Policy
 
+### Fixed
+
+- Faster display of the user's exports tab, now paginated, for users with many exports
+
 ## [2.7.1] - 2026-11-03
 
 ### Added

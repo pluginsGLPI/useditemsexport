@@ -211,7 +211,7 @@ class PluginUseditemsexportExport extends CommonDBTM
      */
     private static function loadItems(string $itemtype, array $ids): array
     {
-        $ids  = array_values(array_unique(array_filter(array_map('intval', $ids))));
+        $ids  = array_values(array_unique(array_filter(array_map(intval(...), $ids))));
         $base = getItemForItemtype($itemtype);
         if ($ids === [] || !$base instanceof CommonDBTM) {
             return [];
