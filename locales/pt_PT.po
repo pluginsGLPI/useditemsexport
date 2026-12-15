@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-25 02:52+0000\n"
+"POT-Creation-Date: 2026-12-01 13:31+0000\n"
 "PO-Revision-Date: 2018-02-20 13:00+0000\n"
 "Last-Translator: Ana Cordeiro, 2026\n"
 "Language-Team: Portuguese (Portugal) (https://app.transifex.com/teclib/teams/28042/pt_PT/)\n"
@@ -22,6 +22,14 @@ msgstr ""
 "Language: pt_PT\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
+#: templates/export_template.html.twig
+msgid "Asset export ref : "
+msgstr "Exportação de activos ref : "
+
+#: templates/export_template.html.twig
+msgid "Signature"
+msgstr "Assinatura"
+
 #: templates/config.html.twig
 msgid "Configuration"
 msgstr "Configuração"
@@ -30,11 +38,11 @@ msgstr "Configuração"
 msgid "Footer text"
 msgstr "Texto de rodapé"
 
-#: templates/config.html.twig inc/config.class.php:96
+#: templates/config.html.twig inc/config.class.php:95
 msgid "Landscape"
 msgstr "Panorama"
 
-#: templates/config.html.twig inc/config.class.php:97
+#: templates/config.html.twig inc/config.class.php:96
 msgid "Portrait"
 msgstr "Retrato"
 
@@ -50,38 +58,30 @@ msgstr "Formato"
 msgid "Generate new export"
 msgstr "Gerar nova exportação"
 
-#: templates/export_template.html.twig
-msgid "Asset export ref : "
-msgstr "Exportação de activos ref : "
-
-#: templates/export_template.html.twig
-msgid "Signature"
-msgstr "Assinatura"
-
-#: front/export.form.php:49
-msgid "PDF successfully generated."
-msgstr "PDF gerado com sucesso."
-
-#: inc/config.class.php:48 inc/export.class.php:46 setup.php:100
+#: inc/config.class.php:48 inc/export.class.php:47 setup.php:101
 msgid "Used items export"
 msgstr "Exportação de itens usados"
 
-#: inc/export.class.php:163
+#: inc/export.class.php:166
 msgid "Reference number of export"
 msgstr "Número de referência da exportação"
 
-#: inc/export.class.php:164
+#: inc/export.class.php:167
 msgid "Date of export"
 msgstr "Data de exportação"
 
-#: inc/export.class.php:165
+#: inc/export.class.php:168
 msgid "Author of export"
 msgstr "Autor da exportação"
 
-#: inc/export.class.php:166
+#: inc/export.class.php:169
 msgid "Export document"
 msgstr "Documento exportado"
 
-#: inc/export.class.php:286
+#: inc/export.class.php:302
 msgid "Used-Items-Export"
 msgstr "Usado-Itens-Exportação"
+
+#: front/export.form.php:50
+msgid "PDF successfully generated."
+msgstr "PDF gerado com sucesso."
